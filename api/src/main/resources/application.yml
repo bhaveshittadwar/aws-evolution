@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:appdb}
+    username: ${DB_USER:bitsatwar}
+    password: ${DB_PASSWORD:bitsatwar}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
