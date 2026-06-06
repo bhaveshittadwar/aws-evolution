@@ -1,0 +1,12 @@
+<h2>Item Inventory</h2>
+
+<div class="inventory-container">
+  @for (item of items; track item.id) {
+    <div style="border-bottom: 1px solid #ddd; padding: 10px;">
+      <strong>{{ item.name }}</strong>
+      <p>{{ item.description }}</p>
+    </div>
+  } @empty {
+    <p>Loading or no items found...</p>
+  }
+</div>
